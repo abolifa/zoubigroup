@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Grup Hakkında",
+    "companies": "Şirketlerimiz",
+    "contact": "İletişim",
+    "menu": "Menü"
+  },
+  "language": "Dil",
+  "hero": {
+    "location": "Misrata, Libya",
+    "title": "Zoubi Group Holding",
+    "description": "Merkezi Misrata’da bulunan Zoubi Group, farklı sektörlerde faaliyet gösteren Libya şirketlerini bir araya getirir."
+  },
+  "albarka": {
+    "name": "Albarka",
+    "sector": "Yapı malzemeleri",
+    "description": "Pişmiş toprak tuğlalar şaşırtmalı sıralar hâlinde dizilerek duvarı oluşturur."
+  },
+  "alwazn-althamin": {
+    "name": "Alwazn Althamin",
+    "sector": "Hurda metal",
+    "description": "Alwazn Althamin hurda metal toplar, satar ve ihraç eder."
+  }
+}

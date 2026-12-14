@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "home": "Startseite",
+    "about": "Über uns",
+    "companies": "Unsere Unternehmen",
+    "contact": "Kontakt",
+    "menu": "Menü"
+  },
+  "language": "Sprache",
+  "hero": {
+    "location": "Misrata, Libyen",
+    "title": "Zoubi Group Holding",
+    "description": "Die Zoubi-Gruppe mit Sitz in Misrata vereint libysche Unternehmen aus verschiedenen Branchen."
+  },
+  "albarka": {
+    "name": "Albarka",
+    "sector": "Baustoffe",
+    "description": "Reihe für Reihe entsteht aus versetzt angeordneten Ziegeln eine Mauer."
+  },
+  "alwazn-althamin": {
+    "name": "Alwazn Althamin",
+    "sector": "Metallschrott",
+    "description": "Alwazn Althamin sammelt, verkauft und exportiert Metallschrott."
+  }
+}

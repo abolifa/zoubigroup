@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "home": "Accueil",
+    "about": "Le groupe",
+    "companies": "Nos sociétés",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "language": "Langue",
+  "hero": {
+    "location": "Misrata, Libye",
+    "title": "Zoubi Group Holding",
+    "description": "Basé à Misrata, le groupe Zoubi réunit des entreprises libyennes actives dans plusieurs secteurs."
+  },
+  "albarka": {
+    "name": "Albarka",
+    "sector": "Matériaux de construction",
+    "description": "Le mur prend forme à mesure que les briques en terre cuite se posent en quinconce."
+  },
+  "alwazn-althamin": {
+    "name": "Alwazn Althamin",
+    "sector": "Ferraille",
+    "description": "Alwazn Althamin collecte, vend et exporte de la ferraille."
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About the Group",
+    "companies": "Our Companies",
+    "contact": "Contact",
+    "menu": "Menu"
+  },
+  "language": "Language",
+  "hero": {
+    "location": "Misrata, Libya",
+    "title": "Zoubi Group Holding",
+    "description": "Based in Misrata, Zoubi Group brings together Libyan companies working across a range of industries."
+  },
+  "albarka": {
+    "name": "Albarka",
+    "sector": "Building materials",
+    "description": "A wall takes shape as terracotta bricks settle into staggered courses."
+  },
+  "alwazn-althamin": {
+    "name": "Alwazn Althamin",
+    "sector": "Scrap metal",
+    "description": "Alwazn Althamin collects, sells and exports scrap metal."
+  }
+}
